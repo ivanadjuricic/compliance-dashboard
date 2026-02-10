@@ -1,0 +1,32 @@
+Control_ID,Control_Name,Framework,Status,Risk_Level,Owner,Due_Date,Remediation_Status,Last_Audit_Date,Finding,Priority
+CTRL-001,A.5.1 - Information Security Policies,ISO 27001,Compliant,Low,David Chen,2026-02-25,Closed,2025-09-24,No issues identified,Low
+CTRL-002,A.6.1 - Internal Organization,ISO 27001,Non-Compliant,Medium,Carol Martinez,2026-03-20,In Progress,2026-01-02,Policy not up to date,Medium
+CTRL-003,A.7.1 - Prior to Employment,ISO 27001,Partially Compliant,Medium,David Chen,2026-02-02,Open,2025-09-02,Review overdue,Medium
+CTRL-004,A.8.1 - Responsibility for Assets,ISO 27001,Non-Compliant,Medium,Alice Johnson,2026-02-04,Closed,2025-12-13,Incomplete implementation,Medium
+CTRL-005,A.9.1 - Access Control Policy,ISO 27001,Partially Compliant,Medium,Carol Martinez,2026-03-11,Open,2025-10-20,Incomplete implementation,Medium
+CTRL-006,A.10.1 - Cryptographic Controls,ISO 27001,Compliant,Low,Frank Brown,2026-03-17,Closed,2025-09-27,No issues identified,Low
+CTRL-007,A.11.1 - Secure Areas,ISO 27001,Non-Compliant,Medium,Alice Johnson,2026-01-28,In Progress,2025-09-08,Process not formalized,Medium
+CTRL-008,A.12.1 - Operational Procedures,ISO 27001,Compliant,Low,David Chen,2026-05-01,Closed,2025-10-11,No issues identified,Low
+CTRL-009,A.13.1 - Network Security Management,ISO 27001,Compliant,Low,Bob Smith,2026-02-20,Closed,2025-10-07,No issues identified,Low
+CTRL-010,A.14.1 - Security in Development,ISO 27001,Non-Compliant,High,David Chen,2026-01-25,Closed,2025-11-25,Missing documentation,High
+CTRL-011,A.15.1 - Supplier Relationships,ISO 27001,Partially Compliant,Low,Frank Brown,2026-04-20,In Progress,2025-12-20,Incomplete implementation,Low
+CTRL-012,A.16.1 - Incident Management,ISO 27001,Partially Compliant,Medium,Emma Wilson,2026-02-04,In Progress,2025-10-14,Review overdue,Medium
+CTRL-013,A.17.1 - Business Continuity,ISO 27001,Compliant,Low,Emma Wilson,2026-04-06,Closed,2025-10-04,No issues identified,Low
+CTRL-014,A.18.1 - Compliance with Legal Requirements,ISO 27001,Compliant,Low,Alice Johnson,2026-02-01,Closed,2025-09-26,No issues identified,Low
+CTRL-015,NIS2-001 - Risk Management Framework,NIS2,Compliant,Low,David Chen,2026-03-04,Closed,2025-12-10,No issues identified,Low
+CTRL-016,NIS2-002 - Incident Handling Procedures,NIS2,Compliant,Low,Alice Johnson,2026-03-17,Closed,2025-08-17,No issues identified,Low
+CTRL-017,NIS2-003 - Business Continuity Planning,NIS2,Compliant,Low,Bob Smith,2026-02-25,Closed,2025-09-20,No issues identified,Low
+CTRL-018,NIS2-004 - Supply Chain Security,NIS2,Compliant,Low,Bob Smith,2026-02-14,Closed,2025-10-17,No issues identified,Low
+CTRL-019,NIS2-005 - Network Security Measures,NIS2,Compliant,Low,David Chen,2026-03-21,Closed,2025-10-12,No issues identified,Low
+CTRL-020,NIS2-006 - Access Control Mechanisms,NIS2,Non-Compliant,Medium,Carol Martinez,2026-02-24,Open,2025-12-19,Review overdue,Medium
+CTRL-021,NIS2-007 - Encryption Implementation,NIS2,Compliant,Low,Carol Martinez,2026-01-16,Closed,2025-10-19,No issues identified,Low
+CTRL-022,NIS2-008 - Vulnerability Management,NIS2,Partially Compliant,Medium,Alice Johnson,2026-04-13,Open,2025-10-03,Policy not up to date,Medium
+CTRL-023,NIS2-009 - Security Awareness Training,NIS2,Compliant,Low,Bob Smith,2026-04-22,Closed,2025-10-14,No issues identified,Low
+CTRL-024,NIS2-010 - Logging and Monitoring,NIS2,Compliant,Low,Frank Brown,2026-01-13,Closed,2025-09-14,No issues identified,Low
+CTRL-025,GDPR-Art.5 - Principles of Data Processing,GDPR,Compliant,Low,Alice Johnson,2026-03-07,Closed,2025-10-13,No issues identified,Low
+CTRL-026,GDPR-Art.6 - Lawfulness of Processing,GDPR,Compliant,Low,Carol Martinez,2026-03-20,Closed,2025-11-21,No issues identified,Low
+CTRL-027,GDPR-Art.25 - Data Protection by Design,GDPR,Compliant,Low,Carol Martinez,2026-03-17,Closed,2025-10-23,No issues identified,Low
+CTRL-028,GDPR-Art.30 - Records of Processing Activities,GDPR,Compliant,Low,Alice Johnson,2026-04-22,Closed,2025-08-31,No issues identified,Low
+CTRL-029,GDPR-Art.32 - Security of Processing,GDPR,Compliant,Low,Alice Johnson,2026-01-29,Closed,2025-08-27,No issues identified,Low
+CTRL-030,GDPR-Art.33 - Breach Notification,GDPR,Compliant,Low,Frank Brown,2026-03-23,Closed,2025-10-10,No issues identified,Low
+CTRL-031,GDPR-Art.35 - Data Protection Impact Assessment,GDPR,Partially Compliant,Medium,David Chen,2026-03-20,In Progress,2025-09-18,Missing documentation,Medium
